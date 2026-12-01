@@ -45,6 +45,8 @@ h1, h2, h3, h4, h5, h6 {
 
 :root{
   font-family: "Roboto", sans-serif;
+  --gray: #E2E8F0;
+  --purple: #8c19d4;
 }
 
 .container{
