@@ -240,6 +240,15 @@ h1, h2, h3, h4, h5, h6 {
   margin: 20px 60px 60px 0px;
 }
 
+.trending-container > div > div{
+  display: flex;
+  margin: 10px 30px 20px 0px;
+}
+
+.trending-container > div > div > div{
+  margin: 0px 0px 10px 40px;
+}
+
 .sidebar-container > h1{
   font-size: 3rem;
   margin-bottom: 50px;
