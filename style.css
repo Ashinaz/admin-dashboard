@@ -191,6 +191,13 @@ h1, h2, h3, h4, h5, h6 {
   color: gray;
 }
 
+.card-icon{
+  display: flex;
+  margin-left: auto;
+  margin-top: auto;
+}
+
+
 .sidebar-container > h1{
   font-size: 3rem;
   margin-bottom: 50px;
