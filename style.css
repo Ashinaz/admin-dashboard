@@ -217,6 +217,14 @@ h1, h2, h3, h4, h5, h6 {
   width: 400px;
 }
 
+.announcement-container > div > div{
+  border-top: 1px solid var(--gray);
+  padding: 20px;
+}
+
+.announcement-container > div > div:first-child{
+  border: none
+}
 
 .sidebar-container > h1{
   font-size: 3rem;
