@@ -153,6 +153,12 @@ h1, h2, h3, h4, h5, h6 {
 .content-container{
   grid-area: 2 / 2 / 3 / 3;
   background-color: var(--gray);
+  display: grid;
+  grid-template: 1fr 1fr / 4fr 1fr;
+  padding: 50px 30px 50px 30px;
+  font-size: 1.1rem;
+  justify-content: center;
+  align-content: center;
 }
 
 .sidebar-container > h1{
