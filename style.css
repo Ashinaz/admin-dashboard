@@ -230,6 +230,16 @@ h1, h2, h3, h4, h5, h6 {
   grid-area: 2 / 2 / 3 / 3;
 }
 
+.trending-container > div{
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  width: 400px;
+  padding: 40px;
+  margin: 20px 60px 60px 0px;
+}
+
 .sidebar-container > h1{
   font-size: 3rem;
   margin-bottom: 50px;
