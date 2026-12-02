@@ -184,6 +184,13 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
 }
 
+.card-text > p{
+  overflow: auto;
+  height: 200px;
+  margin-bottom: 20px;
+  color: gray;
+}
+
 .sidebar-container > h1{
   font-size: 3rem;
   margin-bottom: 50px;
