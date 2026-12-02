@@ -172,6 +172,18 @@ h1, h2, h3, h4, h5, h6 {
   overflow: auto;
 }
 
+.project-container > div > div{
+  background-color: white;
+  height: 400px;
+  width: 500px;
+  padding: 50px 50px 50px 50px;
+  border-radius: 20px;
+  margin: 20px 20px 20px 0;
+  box-shadow: inset 15px 0px 0px 0px rgb(6 156 255);
+  display: flex;
+  flex-direction: column;
+}
+
 .sidebar-container > h1{
   font-size: 3rem;
   margin-bottom: 50px;
